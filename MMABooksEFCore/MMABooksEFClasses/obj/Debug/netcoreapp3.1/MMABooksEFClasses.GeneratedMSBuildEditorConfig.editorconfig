@@ -1,0 +1,3 @@
+is_global = true
+build_property.RootNamespace = MMABooksEFClasses
+build_property.ProjectDir = C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\

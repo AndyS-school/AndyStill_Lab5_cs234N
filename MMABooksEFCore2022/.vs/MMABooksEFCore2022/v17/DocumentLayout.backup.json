@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F660FF91-FC76-4425-A8FC-BEC6B3BCC2A8}|MMABooksEFClasses\\MMABooksEFClasses.csproj|c:\\school\\cs234n_lab5_andystill\\mmabooksefcore2022\\mmabooksefclasses\\mysqlsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F660FF91-FC76-4425-A8FC-BEC6B3BCC2A8}|MMABooksEFClasses\\MMABooksEFClasses.csproj|solutionrelative:mmabooksefclasses\\mysqlsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47A0FD5B-CC46-4F22-AED1-C0B27CB17427}|MMABooksTests\\MMABooksTests.csproj|c:\\school\\cs234n_lab5_andystill\\mmabooksefcore2022\\mmabookstests\\producttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47A0FD5B-CC46-4F22-AED1-C0B27CB17427}|MMABooksTests\\MMABooksTests.csproj|solutionrelative:mmabookstests\\producttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47A0FD5B-CC46-4F22-AED1-C0B27CB17427}|MMABooksTests\\MMABooksTests.csproj|c:\\school\\cs234n_lab5_andystill\\mmabooksefcore2022\\mmabookstests\\customertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47A0FD5B-CC46-4F22-AED1-C0B27CB17427}|MMABooksTests\\MMABooksTests.csproj|solutionrelative:mmabookstests\\customertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47A0FD5B-CC46-4F22-AED1-C0B27CB17427}|MMABooksTests\\MMABooksTests.csproj|c:\\school\\cs234n_lab5_andystill\\mmabooksefcore2022\\mmabookstests\\statetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47A0FD5B-CC46-4F22-AED1-C0B27CB17427}|MMABooksTests\\MMABooksTests.csproj|solutionrelative:mmabookstests\\statetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F660FF91-FC76-4425-A8FC-BEC6B3BCC2A8}|MMABooksEFClasses\\MMABooksEFClasses.csproj|c:\\school\\cs234n_lab5_andystill\\mmabooksefcore2022\\mmabooksefclasses\\models\\mmabookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F660FF91-FC76-4425-A8FC-BEC6B3BCC2A8}|MMABooksEFClasses\\MMABooksEFClasses.csproj|solutionrelative:mmabooksefclasses\\models\\mmabookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "mySqlSettings.json",
+              "DocumentMoniker": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksEFClasses\\mySqlSettings.json",
+              "RelativeDocumentMoniker": "MMABooksEFClasses\\mySqlSettings.json",
+              "ToolTip": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksEFClasses\\mySqlSettings.json",
+              "RelativeToolTip": "MMABooksEFClasses\\mySqlSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-18T19:24:27.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerTests.cs",
+              "DocumentMoniker": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksTests\\CustomerTests.cs",
+              "RelativeDocumentMoniker": "MMABooksTests\\CustomerTests.cs",
+              "ToolTip": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksTests\\CustomerTests.cs",
+              "RelativeToolTip": "MMABooksTests\\CustomerTests.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T04:18:34.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductTests.cs",
+              "DocumentMoniker": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksTests\\ProductTests.cs",
+              "RelativeDocumentMoniker": "MMABooksTests\\ProductTests.cs",
+              "ToolTip": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksTests\\ProductTests.cs",
+              "RelativeToolTip": "MMABooksTests\\ProductTests.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAowEgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T19:44:39.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StateTests.cs",
+              "DocumentMoniker": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksTests\\StateTests.cs",
+              "RelativeDocumentMoniker": "MMABooksTests\\StateTests.cs",
+              "ToolTip": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksTests\\StateTests.cs",
+              "RelativeToolTip": "MMABooksTests\\StateTests.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T19:41:31.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MMABooksContext.cs",
+              "DocumentMoniker": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksEFClasses\\Models\\MMABooksContext.cs",
+              "RelativeDocumentMoniker": "MMABooksEFClasses\\Models\\MMABooksContext.cs",
+              "ToolTip": "C:\\School\\cs234N_Lab5_AndyStill\\MMABooksEFCore2022\\MMABooksEFClasses\\Models\\MMABooksContext.cs",
+              "RelativeToolTip": "MMABooksEFClasses\\Models\\MMABooksContext.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAIwCAAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T19:17:25.031Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

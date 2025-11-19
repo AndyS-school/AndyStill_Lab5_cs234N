@@ -1,0 +1,14 @@
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\bin\Debug\netcoreapp3.1\MMABooksEFClasses.deps.json
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\bin\Debug\netcoreapp3.1\MMABooksEFClasses.dll
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\obj\Debug\netcoreapp3.1\MMABooksEFClasses.AssemblyInfoInputs.cache
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\obj\Debug\netcoreapp3.1\MMABooksEFClasses.AssemblyInfo.cs
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\obj\Debug\netcoreapp3.1\MMABooksEFClasses.csprojAssemblyReference.cache
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\bin\Debug\netcoreapp3.1\MMABooksEFClasses.runtimeconfig.json
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\bin\Debug\netcoreapp3.1\MMABooksEFClasses.runtimeconfig.dev.json
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\obj\Debug\netcoreapp3.1\MMABooksEFClasses.genruntimeconfig.cache
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\bin\Debug\netcoreapp3.1\MMABooksEFClasses.pdb
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\obj\Debug\netcoreapp3.1\MMABooksEFClasses.csproj.CoreCompileInputs.cache
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\obj\Debug\netcoreapp3.1\MMABooksEFClasses.dll
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\obj\Debug\netcoreapp3.1\MMABooksEFClasses.pdb
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\bin\Debug\netcoreapp3.1\mySqlSettings.json
+C:\Courses\CS234N\StartingFiles\EFCoreImplementation\MMABooksEFCore\MMABooksEFClasses\bin\Debug\netcoreapp3.1\mySqlSettingsExample.json
